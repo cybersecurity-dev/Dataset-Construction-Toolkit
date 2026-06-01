@@ -1,0 +1,47 @@
+# VirusTotal SHA256 Scanner - Configuration
+# ============================================
+
+# Directory containing files to scan (absolute or relative path)
+source_dir: "<source_dir>"
+
+# Output directories
+output:
+  json_dir: "./output/json"          # Individual JSON result per file
+  parquet_file: "./output/vt_scan_results.parquet"  # Combined Parquet output
+
+# VirusTotal API
+virustotal:
+  api_key: "<API KEY>"
+  base_url: "https://www.virustotal.com/api/v3"
+  request_delay_seconds: 15          # Free tier: 4 req/min → 15s delay
+  timeout_seconds: 30
+  max_retries: 3
+  retry_delay_seconds: 60            # Wait on 429 Too Many Requests
+
+# File scanning options
+scanner:
+  recursive: true                          # Scan subdirectories recursively
+  skip_extensions: [".log", ".txt", ".py"] # e.g. [".log", ".tmp"] — empty = scan all
+  skip_hidden_files: true                  # Skip files starting with "."
+  max_file_size_mb: 650                    # Skip files larger than this (VT limit ~650 MB)
+  chunk_size_bytes: 8192                   # SHA256 read chunk size
+
+# Parquet options
+parquet:
+  engine: "pyarrow"                  # pyarrow or fastparquet
+  compression: "snappy"              # snappy, gzip, brotli, or none
+  append_mode: true                  # true = append new rows; false = overwrite
+
+# Logging
+logging:
+  level: "INFO"                         # DEBUG, INFO, WARNING, ERROR
+  log_file: "./output/vt_scanner.log"   # Set to "" to disable file logging
+  console: true                         # Print to console
+
+# Priority columns — these appear FIRST in the Parquet file (in this order)
+priority_columns:
+  - "popular_threat_label"
+  - "threat_categories"
+  - "family_labels"
+  - "security_vendors_score"
+  - "community_score"
