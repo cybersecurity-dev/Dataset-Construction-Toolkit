@@ -1,27 +1,4 @@
 <div align="center">
-    
-# **`Dataset Construction`** Toolkit
-</div>
-
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)]()
-[![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)]()
-
-<p align="center">
-    <a href="https://github.com/cybersecurity-dev/"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/github.svg" alt="GitHub"></a>
-    &nbsp;
-    <a href="https://www.youtube.com/@CyberThreatDefence"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/youtube.svg" alt="YouTube"></a>
-    &nbsp;
-    <a href="https://cyberthreatdefence.com/my_awesome_lists"><img height="20" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/blog.svg" alt="My Awesome Lists"></a>
-    <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/bar.gif">
-</p></div>
-
-
-## 📖 Contents
-- [My Awesome Lists](#my-other-awesome-lists)
-- [Contributing](#contributing)
-- [Contributors](#contributors)
-
-## Types of Datasets
 
 ```mermaid
 flowchart TD
@@ -94,6 +71,78 @@ flowchart TD
     class B11,B12,B21,B22,B23,B31,B32,B33,C11,C21,C31,C41,C51,C61,C71,D11,D21,D31,D41,E11,E21,E31,E41 example
 ```
 
+# **`Dataset Construction`** Toolkit
+</div>
+
+[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)]()
+[![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)]()
+
+<p align="center">
+    <a href="https://github.com/cybersecurity-dev/"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/github.svg" alt="GitHub"></a>
+    &nbsp;
+    <a href="https://www.youtube.com/@CyberThreatDefence"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/youtube.svg" alt="YouTube"></a>
+    &nbsp;
+    <a href="https://cyberthreatdefence.com/my_awesome_lists"><img height="20" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/blog.svg" alt="My Awesome Lists"></a>
+    <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/bar.gif">
+</p></div>
+
+
+## 📖 Contents
+- [My Awesome Lists](#my-awesome-lists)
+- [Contributing](#contributing)
+- [Contributors](#contributors)
+
+## Types of Datasets
+
+```mermaid
+flowchart TD
+    A["Cybersecurity Datasets"]
+
+    A --> B["Tabular"]
+    A --> C["Time-Series"]
+    A --> D["Graph"]
+    A --> E["Sequential"]
+    A --> F["Raw / Binary"]
+    A --> G["Text / Logs"]
+    A --> H["Multimodal"]
+
+    B --> B1["Network Flow Features"]
+    B --> B2["Static Malware Features"]
+    B --> B3["System Metrics"]
+
+    C --> C1["Traffic Volume Over Time"]
+    C --> C2["CPU / Memory Usage"]
+    C --> C3["Temporal Behavior Features"]
+
+    D --> D1["Host Communication Graph"]
+    D --> D2["Call Graph"]
+    D --> D3["Control Flow Graph"]
+    D --> D4["Program Dependence Graph"]
+
+    E --> E1["API Call Sequence"]
+    E --> E2["System Call Sequence"]
+    E --> E3["Packet Sequence"]
+
+    F --> F1["PCAP Files"]
+    F --> F2["Executable Files"]
+    F --> F3["Memory Dumps"]
+
+    G --> G1["System Logs"]
+    G --> G2["Application Logs"]
+    G --> G3["Security Event Logs"]
+
+    H --> H1["Network + Host Data"]
+    H --> H2["Static + Dynamic Malware Features"]
+    H --> H3["Graph + Time-Series"]
+
+    classDef root fill:#263238,color:#fff,stroke:#455A64,stroke-width:3px
+    classDef category fill:#1565C0,color:#fff,stroke:#0D47A1,stroke-width:2px
+    classDef example fill:#E8F5E9,color:#1B5E20,stroke:#43A047,stroke-width:1px
+
+    class A root
+    class B,C,D,E,F,G,H category
+    class B1,B2,B3,C1,C2,C3,D1,D2,D3,D4,E1,E2,E3,F1,F2,F3,G1,G2,G3,H1,H2,H3 example
+```
 
 ## Types of Tabular Data
 
@@ -151,7 +200,7 @@ flowchart TD
 
 ##
 
-### My Other Awesome Lists
+### My Awesome Lists
 You can access the my awesome lists [here](https://cyberthreatdefence.com/my_awesome_lists)
 
 ### Contributing
