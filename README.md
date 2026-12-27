@@ -92,8 +92,6 @@ flowchart TD
 - [Contributing](#contributing)
 - [Contributors](#contributors)
 
-## Types of Datasets
-
 ```mermaid
 flowchart TD
     A["Cybersecurity Datasets"]
@@ -144,7 +142,30 @@ flowchart TD
     class B1,B2,B3,C1,C2,C3,D1,D2,D3,D4,E1,E2,E3,F1,F2,F3,G1,G2,G3,H1,H2,H3 example
 ```
 
-## Types of Tabular Data
+## Types of Datasets
+
+| Classification dimension | Type | Description | Example |
+|---|---|---|---|
+| Structure | Structured | Consistent fields and schema | Relational table; flow-feature CSV |
+| Structure | Semi-structured | Flexible or nested records | JSON; XML; structured logs |
+| Structure | Unstructured | No fixed tabular schema | Documents; images; audio; video |
+| Modality / representation | Tabular | Observations represented by features | CSV; Parquet |
+| Modality / representation | Text | Documents or textual records | Reports; logs |
+| Modality / representation | Image | Pixel-based observations | Image collection |
+| Modality / representation | Audio | Sound recordings | Speech or acoustic samples |
+| Modality / representation | Video | Sequences of frames | Video clips |
+| Modality / representation | Graph | Nodes and edges | Communication graph |
+| Modality / representation | Multimodal | Combines multiple representations | Text, image and audio |
+| Temporal organization | Static / snapshot | Fixed observation set | One-time network snapshot |
+| Temporal organization | Time-series | Measurements indexed by time | Traffic volume per minute |
+| Temporal organization | Sequential | Ordered events | API-call sequence |
+| Temporal organization | Streaming | Data arriving continuously | Live telemetry |
+| Label availability | Labeled | Ground-truth labels available | Benign/malicious flows |
+| Label availability | Unlabeled | No target labels | Raw unlabeled traffic |
+| Label availability | Partially labeled | Only some records labeled | Analyst-reviewed subset |
+| Label availability | Weakly labeled | Labels inferred from imperfect signals | Heuristic or capture-level labels |
+
+---
 
 ```mermaid
 flowchart TD
@@ -197,8 +218,22 @@ flowchart TD
     class B3,B4,C3,C4,D3,E4,E5,E6,F3,F4 example
 ```
 
+## Types of Tabular Data
 
-## Types of Graph Data
+| Main type | Subtype | Definition | Cybersecurity example |
+|---|---|---|---|
+| Numerical | Discrete | Countable numerical values | Packet count; connection count |
+| Numerical | Continuous | Measured numerical values | Flow duration; packet interarrival time |
+| Categorical | Nominal | Categories without an intrinsic order | TCP, UDP, ICMP; application type |
+| Categorical | Ordinal | Categories with meaningful order | Low, medium, high risk; severity level |
+| Boolean | Binary | Two possible states | Is encrypted? Is malicious? |
+| Temporal | Timestamp | Specific instant | Connection start time |
+| Temporal | Date | Calendar date | Capture date |
+| Temporal | Duration | Elapsed time; also a numerical measurement | Session duration |
+| Text | Structured identifiers | Strings with a defined syntax | IP address; domain; URL |
+| Text | Free-form text | Less constrained textual content | Log message; User-Agent string |
+
+---
 
 ```mermaid
 flowchart TD
@@ -257,6 +292,32 @@ flowchart TD
     class B1,B2,C1,C2,D1,D2,D3,E1,E2,F1,F2,F3,F4,G1,G2 subtype
     class B3,B4,C3,C4,D4,D5,D6,E3,E4,F5,F6,F7,F8,G3,G4 example
 ```
+
+## Types of Graph Data
+
+| Graph family | Subtype | Nodes and edges / interpretation | Application |
+|---|---|---|---|
+| Network | Host communication graph | Hosts connected by communications | Lateral-movement detection |
+| Network | IP communication graph | IP addresses and observed traffic | Network anomaly detection |
+| Network | Network flow graph | Flows or endpoints with flow relations | Flow-based intrusion detection |
+| Network | DNS resolution graph | Domains, IPs and resolution relations | Malicious infrastructure analysis |
+| Program | Control Flow Graph (CFG) | Basic blocks and control-flow transitions | Program behavior analysis |
+| Program | Call Graph (CG) | Functions and call relations | Call-chain analysis |
+| Program | Data Flow Graph (DFG) | Data values/operations and dependencies | Taint and data-flow analysis |
+| Program | Program Dependence Graph (PDG) | Statements with control/data dependencies | Program slicing |
+| Program | Code Property Graph (CPG) | Integrated syntax, control-flow and data-flow relations | Vulnerability discovery |
+| Behavioral | System call graph | System calls and execution relationships | Malware behavior analysis |
+| Behavioral | API call graph | API operations and relationships | Behavioral classification |
+| Behavioral | Process interaction graph | Processes and interactions | Attack-chain investigation |
+| Behavioral | File / registry access graph | Processes and accessed resources | Endpoint detection |
+| Knowledge | Threat intelligence graph | Indicators, actors, malware, techniques and links | Threat correlation |
+| Knowledge | Attack technique graph | Attack steps or techniques and relationships | Attack-path reasoning |
+| Knowledge | Vulnerability relationship graph | Assets, software and vulnerabilities | Exposure analysis |
+| Temporal | Dynamic communication graph | Time-varying communications | Emerging-attack detection |
+| Temporal | Temporal process graph | Process relationships evolving over time | Process-chain tracking |
+| Temporal | Time-evolving attack graph | Attack states/events over time | Incident reconstruction |
+
+
 
 ##
 
