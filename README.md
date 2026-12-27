@@ -21,6 +21,80 @@
 - [Contributing](#contributing)
 - [Contributors](#contributors)
 
+## Types of Datasets
+
+```mermaid
+flowchart TD
+    A["Types of Datasets"]
+
+    A --> B["By Structure"]
+    A --> C["By Data Modality"]
+    A --> D["By Temporal Organization"]
+    A --> E["By Label Availability"]
+
+    B --> B1["Structured"]
+    B --> B2["Semi-Structured"]
+    B --> B3["Unstructured"]
+
+    B1 --> B11["Tabular Data"]
+    B1 --> B12["Relational Data"]
+
+    B2 --> B21["JSON"]
+    B2 --> B22["XML"]
+    B2 --> B23["Log Records"]
+
+    B3 --> B31["Documents"]
+    B3 --> B32["Images"]
+    B3 --> B33["Audio / Video"]
+
+    C --> C1["Tabular"]
+    C --> C2["Text"]
+    C --> C3["Image"]
+    C --> C4["Audio"]
+    C --> C5["Video"]
+    C --> C6["Graph"]
+    C --> C7["Multimodal"]
+
+    C1 --> C11["CSV / Parquet"]
+    C2 --> C21["Documents / Logs"]
+    C3 --> C31["Image Collections"]
+    C4 --> C41["Speech / Sound"]
+    C5 --> C51["Video Clips"]
+    C6 --> C61["Nodes and Edges"]
+    C7 --> C71["Text + Image + Audio"]
+
+    D --> D1["Static / Snapshot"]
+    D --> D2["Time-Series"]
+    D --> D3["Sequential"]
+    D --> D4["Streaming"]
+
+    D1 --> D11["Fixed Observations"]
+    D2 --> D21["Timestamped Measurements"]
+    D3 --> D31["Ordered Events"]
+    D4 --> D41["Continuous Data Arrival"]
+
+    E --> E1["Labeled"]
+    E --> E2["Unlabeled"]
+    E --> E3["Partially Labeled"]
+    E --> E4["Weakly Labeled"]
+
+    E1 --> E11["Supervised Learning"]
+    E2 --> E21["Unsupervised Learning"]
+    E3 --> E31["Semi-Supervised Learning"]
+    E4 --> E41["Noisy / Heuristic Labels"]
+
+    classDef root fill:#263238,color:#fff,stroke:#455A64,stroke-width:3px
+    classDef category fill:#1565C0,color:#fff,stroke:#0D47A1,stroke-width:2px
+    classDef subtype fill:#E3F2FD,color:#0D47A1,stroke:#1976D2,stroke-width:2px
+    classDef example fill:#E8F5E9,color:#1B5E20,stroke:#43A047,stroke-width:1px
+
+    class A root
+    class B,C,D,E category
+    class B1,B2,B3,C1,C2,C3,C4,C5,C6,C7,D1,D2,D3,D4,E1,E2,E3,E4 subtype
+    class B11,B12,B21,B22,B23,B31,B32,B33,C11,C21,C31,C41,C51,C61,C71,D11,D21,D31,D41,E11,E21,E31,E41 example
+```
+
+
 ## Types of Tabular Data
 
 ```mermaid
