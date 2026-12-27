@@ -198,6 +198,66 @@ flowchart TD
 ```
 
 
+## Types of Graph Data
+
+```mermaid
+flowchart TD
+    A["Types of Graph Data"]
+
+    A --> B["By Edge Direction"]
+    A --> C["By Edge Weight"]
+    A --> D["By Node and Edge Types"]
+    A --> E["By Temporal Behavior"]
+    A --> F["By Graph Structure"]
+    A --> G["By Attribute Information"]
+
+    B --> B1["Directed Graph"]
+    B --> B2["Undirected Graph"]
+    B1 --> B3["One-way Relationships"]
+    B2 --> B4["Bidirectional Relationships"]
+
+    C --> C1["Weighted Graph"]
+    C --> C2["Unweighted Graph"]
+    C1 --> C3["Edges Have Numerical Weights"]
+    C2 --> C4["Edges Represent Connections"]
+
+    D --> D1["Homogeneous Graph"]
+    D --> D2["Heterogeneous Graph"]
+    D --> D3["Bipartite Graph"]
+    D1 --> D4["Single Node and Edge Type"]
+    D2 --> D5["Multiple Node or Edge Types"]
+    D3 --> D6["Two Disjoint Node Sets"]
+
+    E --> E1["Static Graph"]
+    E --> E2["Dynamic / Temporal Graph"]
+    E2 --> E3["Snapshot-Based"]
+    E2 --> E4["Event-Based"]
+
+    F --> F1["Simple Graph"]
+    F --> F2["Multigraph"]
+    F --> F3["Hypergraph"]
+    F --> F4["Tree"]
+    F1 --> F5["No Parallel Edges or Self-Loops"]
+    F2 --> F6["Multiple Edges Between Nodes"]
+    F3 --> F7["Hyperedges Connect Multiple Nodes"]
+    F4 --> F8["Connected and Acyclic"]
+
+    G --> G1["Attributed Graph"]
+    G --> G2["Unattributed Graph"]
+    G1 --> G3["Node and Edge Features"]
+    G2 --> G4["Connectivity Information Only"]
+
+    classDef root fill:#263238,color:#fff,stroke:#455A64,stroke-width:3px
+    classDef category fill:#1565C0,color:#fff,stroke:#0D47A1,stroke-width:2px
+    classDef subtype fill:#E3F2FD,color:#0D47A1,stroke:#1976D2,stroke-width:2px
+    classDef example fill:#E8F5E9,color:#1B5E20,stroke:#43A047,stroke-width:1px
+
+    class A root
+    class B,C,D,E,F,G category
+    class B1,B2,C1,C2,D1,D2,D3,E1,E2,F1,F2,F3,F4,G1,G2 subtype
+    class B3,B4,C3,C4,D4,D5,D6,E3,E4,F5,F6,F7,F8,G3,G4 example
+```
+
 ##
 
 ### My Awesome Lists
